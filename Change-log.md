@@ -1,4 +1,9 @@
-All notable changes to this project will be documented in this file.
+All notable changes to this project will be documented in this file. To get the latest version in a Cocoa pods project, kindly run the following command to install the latest version. 
+ 
+```
+$pod update
+``` 
+
  
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/). 
