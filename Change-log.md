@@ -20,4 +20,4 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 ### Fixed 
 - Navigation bar issue
 ### Deprecated
-- API startChat is no longer supported. The conversation starts once the navigation controller is presented. 
+- API `startChat` is no longer supported. The conversation starts once the navigation controller is presented. 
