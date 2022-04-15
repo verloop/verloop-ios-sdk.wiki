@@ -1,4 +1,4 @@
-All notable changes to this project will be documented in this file. To get the latest version in a Cocoa pods project, kindly run the following command to install the latest version. 
+All notable changes to this project will be documented in this file. To update to the latest version in a Cocoa pods project, kindly run the following command to update to the latest version. 
  
 ```
 $pod update
