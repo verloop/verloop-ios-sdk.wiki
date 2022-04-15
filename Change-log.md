@@ -8,7 +8,7 @@ $pod update
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/). 
 
-## [0.2.0] - 2022-04-15
+## [0.2.0 - rc.1] - 2022-04-15
 ### Changed
 - Logical changes under the hood. Chat loads only after internal state is ready. 
 - Does not depend on query params to configure with livechat application
