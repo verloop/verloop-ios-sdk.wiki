@@ -6,12 +6,20 @@ $pod update
 
 And to install the latest release candidate, add the following line in your `Podfile`. 
 ```
-pod 'VerloopSDKiOS', :git => 'https://github.com/verloop/ios-sdk.git', :tag => '0.2.0-rc.2'
+pod 'VerloopSDKiOS', :git => 'https://github.com/verloop/ios-sdk.git', :tag => '0.2.0-rc.3'
 ```
 
  
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/). 
+
+
+## [0.2.0 - rc.3] - 2022-04-27
+### Changed
+- Support iOS 11 and above.
+- Added `VLEventDelegate`. Get notified on various events, via the delegate methods. Look at the documentation for details. 
+### Fixed 
+- SDK Version Map
 
 ## [0.2.0 - rc.2] - 2022-04-15
 ### Changed
