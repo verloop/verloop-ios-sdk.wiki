@@ -6,13 +6,19 @@ $pod update
 
 And to install the latest release candidate, add the following line in your `Podfile`. 
 ```
-pod 'VerloopSDKiOS', :git => 'https://github.com/verloop/ios-sdk.git', :tag => '0.2.0-rc.3'
+pod 'VerloopSDKiOS', :git => 'https://github.com/verloop/ios-sdk.git', :tag => '0.2.0-rc.4'
 ```
 
  
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/). 
 
+## [0.2.0 - rc.4] - 2022-05-11
+### Changed
+- Lazy loading of Verloop's livechat. VerloopSDK object can be can be configured and initialised anywhere in the client's app. Livechat is loaded and is in memory only when the chat window is presented. 
+
+### Fixed 
+- Loader issue on livechat window. 
 
 ## [0.2.0 - rc.3] - 2022-04-27
 ### Changed
