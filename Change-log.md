@@ -6,7 +6,7 @@ $pod update
 
 And to install the latest release candidate, add the following line in your `Podfile`. 
 ```
-pod 'VerloopSDKiOS', :git => 'https://github.com/verloop/ios-sdk.git', :tag => '0.2.0-rc.4'
+pod 'VerloopSDKiOS', :git => 'https://github.com/verloop/ios-sdk.git', :tag => '0.2.0-rc.5'
 ```
 
  
