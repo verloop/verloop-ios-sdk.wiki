@@ -13,6 +13,13 @@ pod 'VerloopSDKiOS', :git => 'https://github.com/verloop/ios-sdk.git', :tag => '
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/). 
 
+
+## [0.2.0 - rc.5] - 2022-05-19
+
+### Fixed 
+- A Crash Issue, while lazy loading. 
+
+
 ## [0.2.0 - rc.4] - 2022-05-11
 ### Changed
 - Lazy loading of Verloop's livechat. VerloopSDK object can be can be configured and initialised anywhere in the client's app. Livechat is loaded and is in memory only when the chat window is presented. 
