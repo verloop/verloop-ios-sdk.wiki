@@ -16,38 +16,30 @@ pod 'VerloopSDKiOS', :git => 'https://github.com/verloop/ios-sdk.git', :tag => '
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/). 
 
-## [0.2.5] - 2022-05-19
+## [0.2.5] - 2022-07-06
 
 ### Fixed 
-- A Crash Issue, while lazy loading. 
+- Attachment bug
 
 
-
-## [0.2.4] - 2022-05-19
-
-### Fixed 
-- A Crash Issue, while lazy loading. 
-
-
-
-## [0.2.3] - 2022-05-19
+## [0.2.4] - 2022-06-31
 
 ### Fixed 
-- A Crash Issue, while lazy loading. 
+- Not emptying user defaults
 
 
-## [0.2.2] - 2022-05-19
-
-### Fixed 
-- A Crash Issue, while lazy loading. 
-
-## [0.2.1] - 2022-05-19
+## [0.2.2] - 2022-06-28
 
 ### Fixed 
-- A Crash Issue, while lazy loading. 
+- Loader bug on the chat window
+
+## [0.2.1] - 2022-06-28
+
+### Fixed 
+- URL Listeners 
 
 
-## [0.2.0] - 2022-05-19
+## [0.2.0] - 2022-06-17
 
 ### First revamped Stable Release 
 
