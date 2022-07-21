@@ -1,12 +1,15 @@
-All notable changes to this project will be documented in this file. To update to the latest major version in a Cocoa pods project, kindly run the following command to update to the latest version. 
+All notable changes to this project will be documented in this file. To update to the latest major version in a Cocoa pods project, kindly run the following command to update to the latest version v0.2.5 
  
 ```
 $pod update
 ``` 
-
-And to install the latest release candidate, add the following line in your `Podfile`. 
+or 
 ```
-pod 'VerloopSDKiOS', :git => 'https://github.com/verloop/ios-sdk.git', :tag => '0.2.0-rc.5'
+$pod install
+``` 
+or to install a specific version (for example 0.2.4), add the following line in your `Podfile`. 
+```
+pod 'VerloopSDKiOS', :git => 'https://github.com/verloop/ios-sdk.git', :tag => '0.2.4'
 ```
 
  
