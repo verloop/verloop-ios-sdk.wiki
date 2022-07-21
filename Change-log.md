@@ -3,7 +3,8 @@ All notable changes to this project will be documented in this file. To update t
 ```
 $pod update
 ``` 
-or 
+
+To integrate with the existing project for the first time run: 
 ```
 $pod install
 ``` 
@@ -19,13 +20,13 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 ## [0.2.5] - 2022-07-06
 
 ### Fixed 
-- Attachment bug
+- File attachment bug on chat
 
 
 ## [0.2.4] - 2022-06-31
 
 ### Fixed 
-- Not emptying user defaults
+- Clearing all user default keys
 
 
 ## [0.2.2] - 2022-06-28
