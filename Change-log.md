@@ -1,4 +1,4 @@
-All notable changes to this project will be documented in this file. To update to the latest major version in a Cocoa pods project, kindly run the following command to update to the latest version v0.2.5 
+All notable changes to this project will be documented in this file. To update to the latest major version in a Cocoa pods project, kindly run the following command to update to the latest version v0.2.7
  
 ```
 $pod update
@@ -10,12 +10,19 @@ $pod install
 ``` 
 or to install a specific version (for example 0.2.4), add the following line in your `Podfile`. 
 ```
-pod 'VerloopSDKiOS', :git => 'https://github.com/verloop/ios-sdk.git', :tag => '0.2.4'
+pod 'VerloopSDKiOS', :git => 'https://github.com/verloop/ios-sdk.git', :tag => '0.2.7'
 ```
 
  
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/). 
+
+## [0.2.7] - 2024-02-27
+
+### Fixed 
+- Title and colour of the navigation header based on V2 of livechat.
+
+
 
 ## [0.2.5] - 2022-07-06
 
