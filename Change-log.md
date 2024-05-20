@@ -10,12 +10,18 @@ $pod install
 ``` 
 or to install a specific version (for example 0.2.4), add the following line in your `Podfile`. 
 ```
-pod 'VerloopSDKiOS', :git => 'https://github.com/verloop/ios-sdk.git', :tag => '0.2.9'
+pod 'VerloopSDKiOS', :git => 'https://github.com/verloop/ios-sdk.git', :tag => '0.2.10'
 ```
 
  
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/). 
+
+
+## [0.2.10] - 2024-05-20
+
+### Fixed 
+- Title and colour of the navigation header of V2 livechat is black in colour when triggers are added. Removed triggers on iOS because we wouldn't need triggers on the SDK and the API needs to be fixed. 
 
 
 ## [0.2.9] - 2024-05-20
